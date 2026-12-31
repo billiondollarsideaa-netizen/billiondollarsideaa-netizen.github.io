@@ -1,1 +1,12 @@
-
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.billiondollarsideaa.scriptwise",
+    "sha256_cert_fingerprints": [
+      "00:6D:81:24:0A:A5:05:09:44:7C:3E:F3:6C:1A:3C:B5:46:A3:45:DB:63:A2:8F:0C:26:6A:C1:68:E0:E8:7B:7B",
+      "50:D9:73:EA:42:41:14:22:12:7B:B2:73:91:A1:5A:78:8E:57:45:07:36:D9:C0:31:35:6D:A8:9D:49:A2:5C:FE",
+      "65:55:9F:AA:AD:43:93:59:B7:65:0A:1E:2B:EC:DA:0B:EA:49:58:01:54:68:2A:47:F0:4F:AC:D1:27:D2:CC:35"
+    ]
+  }
+}]
